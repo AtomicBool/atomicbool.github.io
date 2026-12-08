@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ryan Zhang</title>
+  <meta name="description" content="个人主页">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = "auto";
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+      }
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body class="page-about">
+  <div class="site-shell">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../zh/index.html">Ryan Zhang</a>
+
+    <nav class="site-nav" aria-label="Main">
+      <a class="nav-link is-active"
+         href="../zh/index.html#about">关于</a>
+      <a class="nav-link"
+         href="../zh/blog/index.html">博客</a>
+      <a class="nav-link"
+         href="../zh/cv/index.html">简历</a>
+    </nav>
+
+    <div class="header-tools">
+<div class="search-widget" data-search>
+  <input class="search-input" type="search" autocomplete="off" spellcheck="false"
+         placeholder="搜索文章..." aria-label="搜索">
+  <div class="search-panel" hidden>
+    <div class="search-results"></div>
+  </div>
+</div>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle
+              aria-label="切换主题" title="切换主题">
+        <span class="icon-sun" aria-hidden="true">☀</span>
+        <span class="icon-moon" aria-hidden="true">☾</span>
+      </button>
+
+      <div class="lang-switch" aria-label="语言">
+          <span class="lang-link is-active" lang="zh">中文</span>
+          <a class="lang-link" lang="en" href="../en/index.html">EN</a>
+      </div>
+    </div>
+  </div>
+</header>    <main class="site-main">
+      <div class="container">
+<section id="about" class="about">
+  <div class="about-head">
+    <div class="about-text">
+      <h1 class="site-name">Ryan Zhang</h1>
+      <p class="headline">本科生@UBC</p>
+    </div>
+  </div>
+
+  <div class="prose intro"><p>Ryan的个人主页.</p>
+<ul>
+<li>个人简历</li>
+<li>Blog</li>
+</ul>
+<p>想了解更完整的经历，可以看看 <a href="../zh/cv/index.html">简历</a>。</p></div>
+
+  <ul class="contact-list">
+    <li><a class="contact-link" href="mailto:atmcbool@student.ubc.ca">Email</a></li>
+    <li><a class="contact-link" href="https://github.com/atomicbool" target="_blank" rel="noopener">GitHub</a></li>
+  </ul>
+</section>
+
+<section class="home-section">
+  <div class="section-head">
+    <h2>最近文章</h2>
+    <a class="more-link" href="../zh/blog/index.html">全部文章 →</a>
+  </div>
+  <div class="post-list">
+<article class="post-card">
+  <a class="post-card-title" href="../zh/blog/degree-planning.html">如何两年速通UBC: 假如人生能重来，选课怎么选</a>
+  <div class="post-card-meta">
+    <time datetime="2026-12-08">2026 年 12 月 8 日</time>
+<span class="tag">杂谈</span>  </div>
+<p class="post-card-excerpt">PART 1 - AP 必须的: AP微积分BC - 6学分 换 math100 + 101 选修的: (只是为了选修学分, 唯一需要注意的是最后毕业时候72个学分需要来自science) (不一定按照下面的列表学) - AP计算机A - 3学分 换 (当选修用) 3个计算机大一学分 - AP物理C/别的什么东西 - 3 学分 - AP化学 - 4 学分…</p></article><article class="post-card">
+  <a class="post-card-title" href="../zh/blog/story-answer-questions.html">另外两个小故事</a>
+  <div class="post-card-meta">
+    <time datetime="2026-12-06">2026 年 12 月 6 日</time>
+<span class="tag">写作</span>  </div>
+<p class="post-card-excerpt">科技改造世界时，也改造着我们的想象 大模型在后来成了 外置皮层 不用ai统治世界，ai就像是大脑统治脊椎一样统治了人类，改造想象 装满了义体的人就像忒修斯之船 小时候人们喜欢发问，长大后往往看重结论 现在社会不喜欢小孩子发问 所以小孩成了大人后喜欢发问 那这时候谁是小孩 谁是大人 AI给了个建议：但被打压后大人变小孩变回大人 为什么我要写这么多故事…</p></article><article class="post-card">
+  <a class="post-card-title" href="../zh/blog/story-loop.html">生于忧患死于安乐</a>
+  <div class="post-card-meta">
+    <time datetime="2026-12-05">2026 年 12 月 5 日</time>
+<span class="tag">写作</span>  </div>
+<p class="post-card-excerpt">一个关于循环的故事。 生于忧患，死于安乐 一个人进到了一个虚拟的地方 每一次能给自己留一个纸条 一开始也得是一步步耍起 但是过得特别安逸，在某一个非常重要的节点，这个纸条的意义由出逃，变成了“这个纸条肯定是假的 不要出去” 最好是这一天的前一次这个主角差点沉沦在这个虚拟世界 最后一秒发现疯狂地写下一堆字 最后彻底沉迷在这里面了</p></article>  </div>
+</section>
+
+      </div>
+    </main>
+<footer class="site-footer">
+  <div class="container">
+    <p>
+  © 2026 Ryan Zhang ·
+  <a href="https://github.com/atomicbool">GitHub</a> ·
+</p>
+  </div>
+</footer>  </div>
+<button class="back-to-top" type="button" data-backtop
+        aria-label="返回顶部" title="返回顶部">▲</button>  <script>window.SITE = {"lang": "zh", "root": "../", "searchIndexUrl": "../data/search-zh.json", "strings": {"empty": "\u8f93\u5165\u5173\u952e\u8bcd\u641c\u7d22\u6587\u7ae0", "noResults": "\u6ca1\u6709\u627e\u5230\u5339\u914d\u7684\u6587\u7ae0", "recent": "\u6700\u8fd1\u6587\u7ae0", "results": "\u641c\u7d22\u7ed3\u679c"}};</script>
+  <script src="../data/search-zh.js"></script>
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>
