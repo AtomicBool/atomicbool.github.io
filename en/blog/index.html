@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog · Ryan Zhang</title>
+  <meta name="description" content="personal site">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = "auto";
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+      }
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body class="page-blog">
+  <div class="site-shell">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="../../en/index.html">Ryan Zhang</a>
+
+    <nav class="site-nav" aria-label="Main">
+      <a class="nav-link"
+         href="../../en/index.html#about">About</a>
+      <a class="nav-link is-active"
+         href="../../en/blog/index.html">Blog</a>
+      <a class="nav-link"
+         href="../../en/cv/index.html">CV</a>
+    </nav>
+
+    <div class="header-tools">
+<div class="search-widget" data-search>
+  <input class="search-input" type="search" autocomplete="off" spellcheck="false"
+         placeholder="Search posts..." aria-label="Search">
+  <div class="search-panel" hidden>
+    <div class="search-results"></div>
+  </div>
+</div>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle
+              aria-label="Toggle theme" title="Toggle theme">
+        <span class="icon-sun" aria-hidden="true">☀</span>
+        <span class="icon-moon" aria-hidden="true">☾</span>
+      </button>
+
+      <div class="lang-switch" aria-label="Language">
+          <a class="lang-link" lang="zh" href="../../zh/blog/index.html">中文</a>
+          <span class="lang-link is-active" lang="en">EN</span>
+      </div>
+    </div>
+  </div>
+</header>    <main class="site-main">
+      <div class="container">
+<header class="page-head">
+  <div class="page-head-text">
+    <h1>Blog</h1>
+    <p class="page-sub">0 posts</p>
+  </div>
+</header>
+
+
+<div class="blog-search-row">
+<div class="search-widget" data-search>
+  <input class="search-input" type="search" autocomplete="off" spellcheck="false"
+         placeholder="Search posts..." aria-label="Search">
+  <div class="search-panel" hidden>
+    <div class="search-results"></div>
+  </div>
+</div></div>
+
+<p class="empty-state">No posts yet.</p>
+
+      </div>
+    </main>
+<footer class="site-footer">
+  <div class="container">
+    <p>
+  © 2026 Ryan Zhang ·
+  <a href="https://github.com/atomicbool">GitHub</a> ·
+</p>
+  </div>
+</footer>  </div>
+<button class="back-to-top" type="button" data-backtop
+        aria-label="Back to top" title="Back to top">▲</button>  <script>window.SITE = {"lang": "en", "root": "../../", "searchIndexUrl": "../../data/search-en.json", "strings": {"empty": "Type to search posts", "noResults": "No matching posts", "recent": "Recent posts", "results": "Results"}};</script>
+  <script src="../../data/search-en.js"></script>
+  <script src="../../assets/js/site.js"></script>
+</body>
+</html>
